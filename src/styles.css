@@ -46,3 +46,7 @@
 .embed-plus-container > .aspect-video {
   aspect-ratio: 16 / 9;
 }
+
+.embed-plus-container iframe[src^="https://hatenablog-parts.com/embed"] {
+  height: 190px;
+}

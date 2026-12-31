@@ -19,3 +19,4 @@ Since Obsidian officially supports only [a few kinds of web pages](https://obsid
 - [Bluesky](https://bsky.app/)
 - [GitHub Gist](https://gist.github.com/)
 - [Niconico](https://www.nicovideo.jp/)
+- [Hatena Blog](https://hatena.blog/)

@@ -4,7 +4,7 @@ import { loaded } from "./effect.ts";
 export interface EmbedSourceMeta {
   name: string;
   logo: string;
-  origin: string;
+  origin: string | RegExp;
 }
 
 export interface EmbedSourceStatic {
@@ -26,7 +26,7 @@ export abstract class EmbedSource {
     return undefined;
   }
   onMessage(event: MessageEvent): boolean {
-    void event;
+    event;
     return false;
   }
   loaded(): void {
@@ -63,7 +63,10 @@ export function lookup(url: string): EmbedSource | null {
   }
   const origin = new URL(url).origin;
   for (const source of sources) {
-    if (source.meta.origin === origin) {
+    if (
+      source.meta.origin === origin ||
+      (source.meta.origin instanceof RegExp && source.meta.origin.test(origin))
+    ) {
       // TODO: proper src check
       const newInstance = new source(url);
       instances.set(url, newInstance);
