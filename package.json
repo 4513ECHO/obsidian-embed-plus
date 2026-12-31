@@ -3,7 +3,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "vp build --mode prod",
+    "build": "vp build --mode prod && mv dist/manifest.json dist/main.js dist/styles.css .",
     "lint": "vp run check",
     "prepare": "vp config"
   },
