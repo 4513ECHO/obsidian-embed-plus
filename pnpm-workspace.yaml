@@ -3,6 +3,3 @@ catalog:
   vite-plus: 1.9.0
 overrides:
   vite@*: "catalog:"
-peerDependencyRules:
-  allowedVersions:
-    obsidian: "^1.8.7"
